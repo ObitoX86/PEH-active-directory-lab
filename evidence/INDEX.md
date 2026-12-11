@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence standards](README.md)
 
-40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Five additional assessment screenshots are provided unchanged. The offline recovery screenshot is not published.
+40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Eight additional assessment screenshots are provided unchanged.
 
 ## Infrastructure and initial checks
 
@@ -75,5 +75,15 @@
 | [Screenshot 43](2026-12-11_43-windows-network-path.webp) | Windows network path |
 | [Screenshot 44](2026-12-11_44-windows-access-denied.webp) | Windows credentials prompt and access denied |
 | [Screenshot 45](2026-12-11_45-responder-authentication-exposure.webp) | Poisoned responses and NetNTLMv2 records |
+
+## Offline password-strength assessment — 11 December 2026
+
+[View the illustrated password recovery assessment](../docs/03-assessment-journal.md#02--offline-password-strength-assessment).
+
+| Screenshot | Observation |
+| --- | --- |
+| [Screenshot 46](2026-12-11_46-hash-file.webp) | Captured authentication record saved to file |
+| [Screenshot 47](2026-12-11_47-hashcat-assessment.webp) | Hashcat password-strength assessment |
+| [Screenshot 48](2026-12-11_48-hashcat-recovery-result.webp) | Successful offline password recovery |
 
 [Original inline gallery](https://github.com/ObitoX86/PEH-active-directory-lab/blob/974e2dcc3a4b9991b9322e898be95df1494ec62e/evidence/INDEX.md)

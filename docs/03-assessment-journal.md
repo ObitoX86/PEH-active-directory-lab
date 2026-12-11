@@ -46,13 +46,34 @@ Responder reports poisoned LLMNR, mDNS and NBT-NS responses alongside SMB NetNTL
 
 ## 02 — Offline password-strength assessment
 
-**Objective:** Evaluate password resistance to offline guessing.
+**Objective:** Demonstrate the risk of weak passwords following authentication exposure.
 
 **Tool:** Hashcat v7.1.2.
 
-**Result:** Screenshot-supported recovery of one NetNTLMv2 response (1/1). The displayed session lasted approximately three seconds.
+### 1. Captured authentication record
 
-**Impact:** Demonstrates the risk of weak lab passwords. Successful account access, privileges and lateral movement were not verified.
+The captured lab authentication record is saved in a local text file.
+
+![Saved authentication record](../evidence/2026-12-11_46-hash-file.webp)
+
+### 2. Password-strength assessment
+
+The terminal shows the offline password assessment prepared in Hashcat.
+
+![Hashcat assessment](../evidence/2026-12-11_47-hashcat-assessment.webp)
+
+### 3. Password recovery result
+
+![Hashcat recovery result](../evidence/2026-12-11_48-hashcat-recovery-result.webp)
+
+| Metric | Observed result |
+| --- | --- |
+| Status | Cracked |
+| Recovered | 1/1 (100%) |
+| Wordlist progress | 0.03% |
+| Displayed session duration | Approximately 3 seconds |
+
+**Impact:** The lab password was recovered. Successful account access, privileges and lateral movement were not verified.
 
 **Mitigation:** Strong unique passwords, compromised-password screening and reduced NTLM reliance.
 
@@ -62,7 +83,7 @@ Pending verified results.
 
 ## Evidence and scope
 
-Five original screenshots support the name-resolution and authentication exposure observations. The lab challenge-response values are visible as supplied. The offline recovery screenshot has not been published. The user confirmed authorisation and isolation for the assessment environment; these were not independently verified. The interface screenshot shows two active network adapters, so it does not itself establish containment. These observations are not attributed to the original infrastructure hosts without matching evidence.
+Eight original screenshots support the authentication exposure and offline password recovery observations. Lab authentication material is visible as supplied. The user confirmed authorisation and isolation for the assessment environment; these were not independently verified. The interface screenshot shows two active network adapters, so it does not itself establish containment. These observations are not attributed to the original infrastructure hosts without matching evidence.
 
 Mitigations are recommendations, not verified remediations.
 
