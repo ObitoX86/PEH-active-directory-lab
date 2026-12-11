@@ -1278,11 +1278,23 @@ RTNETLINK answers: Network is unreachable
 
 **Observed evidence:** Screenshots supplied on 11 December show Responder initialisation, reported LLMNR, mDNS and NBT-NS poisoned responses, a Windows network credentials prompt with access denied, and multiple SMB NTLMv2 challenge-response records.
 
-**Interpretation:** Authentication material exposure was observed. A direct IP-based UNC connection was also shown; this does not independently establish that name-resolution poisoning caused the captured authentication attempts. Password recovery, successful access, account compromise and relay were not demonstrated.
+**Interpretation:** Authentication material exposure was observed. A direct IP-based UNC connection was also shown; this does not independently establish that name-resolution poisoning caused the captured authentication attempts. Password recovery was not demonstrated at this stage; see the subsequent password-strength assessment. Successful access, account compromise and relay were not demonstrated.
 
 **Defensive controls (recommended, not yet tested):** Disable unnecessary LLMNR and NBT-NS, restrict NTLM where feasible, enforce SMB signing to reduce relay risk, and monitor anomalous name-resolution responses.
 
 **Evidence handling:** Original screenshots are withheld from public publication because they contain authentication material and environment identifiers. This observation is not attributed to the previously inventoried machines. The user confirms the exercise was authorised and the VMware training environment is completely isolated from the university's live network. This is user-confirmed, not independently verified. Public evidence should exclude raw authentication material.
+
+---
+
+## 2026-12-11 — Offline password-strength assessment
+
+**Evidence:** Supplied Hashcat v7.1.2 output identifies NetNTLMv2, reports status Cracked and 1/1 recovered (100%), with 0.03% wordlist progress. Displayed session start and stop are approximately three seconds apart.
+
+**Result:** Recovery of the password associated with the captured lab authentication response is screenshot-supported. This demonstrates the impact of weak passwords. The result does not independently establish successful domain login, account privileges, relay, or a causal connection between the earlier poisoned responses and the authentication capture.
+
+**Recommended controls:** Strong unique passwords, screening against common and compromised passwords, restriction of legacy authentication, and monitoring of anomalous name-resolution traffic. Mitigation effectiveness is not yet tested.
+
+**Evidence handling:** Raw challenge-response records and recovered password are excluded from public documentation. Screenshot publication remains pending.
 
 ---
 
