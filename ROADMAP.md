@@ -90,6 +90,9 @@ Each phase remains **not verified** until relevant lab evidence is recorded.
 - [ ] Explain why each observation matters for AD security.
 
 ## Phase 3 — Initial attack-vector assessment
+- [x] Record screenshot-supported name-resolution response observations and SMB NTLMv2 authentication exposure (2026-12-11); causal link, password recovery and compromise not established.
+- [x] Document recommended preventive controls for this observation; implementation and effectiveness remain untested.
+- [ ] Verify scope and publication permissions; withhold raw authentication material and environment identifiers.
 - [ ] Test relevant PEH course techniques safely in the owned lab.
 - [ ] Record preconditions, evidence, success/failure and limitations.
 - [ ] Describe the associated preventive controls.
