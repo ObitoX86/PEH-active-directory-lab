@@ -79,4 +79,4 @@ VMnet8 NAT is identified; all four baseline snapshots (Kali, HYDRA-DC, THEPUNISH
 
 ## Current assessment milestone — 11 December 2026
 
-Name-resolution security and SMB authentication exposure observations are recorded in the [assessment journal](docs/03-assessment-journal.md). Recommended controls are documented in the [mitigation mapping](docs/05-mitigation-mapping.md). Raw authentication material and environment identifiers are withheld. Scope and publication permissions require verification before further active testing or screenshot publication.
+Name-resolution security and SMB authentication exposure observations are recorded in the [assessment journal](docs/03-assessment-journal.md). Recommended controls are documented in the [mitigation mapping](docs/05-mitigation-mapping.md). Raw authentication material and environment identifiers are withheld. The user confirms authorised testing in a VMware training environment isolated from the live university network. Isolation and permission are user-reported; publication permission has not been independently verified.
