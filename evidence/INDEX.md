@@ -66,10 +66,12 @@
 
 ## Name-resolution and authentication exposure — 11 December 2026
 
+[View the illustrated assessment write-up](../docs/03-assessment-journal.md#01--llmnr-poisoning-and-ntlmv2-capture). Evidence below follows the presentation sequence.
+
 | Screenshot | Observation |
 | --- | --- |
-| [Screenshot 41](2026-12-11_41-responder-initialisation.webp) | Responder initialisation |
 | [Screenshot 42](2026-12-11_42-kali-interface-configuration.webp) | Kali interface configuration |
+| [Screenshot 41](2026-12-11_41-responder-initialisation.webp) | Responder initialisation |
 | [Screenshot 43](2026-12-11_43-windows-network-path.webp) | Windows network path |
 | [Screenshot 44](2026-12-11_44-windows-access-denied.webp) | Windows credentials prompt and access denied |
 | [Screenshot 45](2026-12-11_45-responder-authentication-exposure.webp) | Poisoned responses and NetNTLMv2 records |
