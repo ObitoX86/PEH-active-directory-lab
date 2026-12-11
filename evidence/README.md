@@ -6,4 +6,4 @@ The baseline collection contains 40 screenshots covering infrastructure, Active 
 
 Use descriptive filenames and retain only meaningful evidence in write-ups. Redact passwords, challenge-response material, tickets, tokens and unnecessary identifying details. Preserve technical outcomes accurately.
 
-Later assessment observations are documented in the [security assessment](../docs/03-assessment-journal.md); screenshots containing authentication material are withheld.
+Five redacted assessment screenshots are indexed alongside the baseline collection. The [security assessment](../docs/03-assessment-journal.md) explains the results and limitations. Raw authentication material and the offline recovery screenshot are not published.

@@ -14,6 +14,14 @@
 
 **Mitigation:** Disable unnecessary fallback name-resolution protocols, restrict legacy authentication and enforce SMB signing to reduce relay risk.
 
+### Screenshot evidence
+
+![Responder authentication exposure — sensitive fields redacted](../evidence/2026-12-11_45-responder-authentication-exposure.png)
+
+![Windows authentication prompt — access denied](../evidence/2026-12-11_44-windows-access-denied.png)
+
+[Responder initialisation](../evidence/2026-12-11_41-responder-initialisation.png) · [Kali interfaces](../evidence/2026-12-11_42-kali-interface-configuration.png) · [Windows network path](../evidence/2026-12-11_43-windows-network-path.png)
+
 ## 02 — Offline password-strength assessment
 
 **Objective:** Evaluate password resistance to offline guessing.
@@ -32,7 +40,7 @@ Pending verified results.
 
 ## Evidence and scope
 
-Assessment screenshots containing raw authentication material or recovered passwords are not published. The user confirmed authorisation and isolation for the assessment environment; these were not independently verified. These observations are not attributed to the original infrastructure hosts without matching evidence.
+Five redacted screenshots support the name-resolution and authentication exposure observations. Raw challenge-response values and recovered passwords are not published. The offline recovery screenshot has not been published. The user confirmed authorisation and isolation for the assessment environment; these were not independently verified. The interface screenshot shows two active network adapters, so it does not itself establish containment. These observations are not attributed to the original infrastructure hosts without matching evidence.
 
 Mitigations are recommendations, not verified remediations.
 

@@ -42,7 +42,7 @@ The diagram represents the original infrastructure lab. Later assessment observa
 
 ## Evidence
 
-[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots covering infrastructure, directory configuration and connectivity.
+[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots and five redacted assessment screenshots.
 
 ![Domain controller verification](evidence/2026-11-20_03-hydra-dc-ad-identity.png)
 
