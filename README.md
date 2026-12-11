@@ -19,7 +19,7 @@ This project documents the design, administration and authorised security testin
 | SPIDERMAN secure-channel diagnostics | Mixed results — investigation pending | `Test-ComputerSecureChannel` remained `False` when repeated elevated (user-reported); `nltest /sc_query` previously showed last-used `NERR_Success`. Unresolved, deferred; see [issue #1](https://github.com/ObitoX86/PEH-active-directory-lab/issues/1) |
 | Active Directory OU and group inventory | Partially documented | Two OUs identified; 20 groups found directly under `Groups`; `Domain Admins` has 3 verified direct user members (`Administrator`, `Tony Stark`, `SQL Service`). Other memberships and GPOs pending |
 | Intentional service-account attack setup | Prerequisite documented | `SQLService` is a direct member of `Domain Admins` and has SPN `HYDRA-DC/SQLService.MARVEL.local:60111`, deliberately configured for the PEH lab. No Kerberoasting execution verified |
-| Initial attack vectors | Authentication exposure observed (11 December 2026) | Name-resolution responses and SMB NTLMv2 exposure documented; causal link, password recovery and compromise not verified. See [assessment journal](docs/03-assessment-journal.md). |
+| Initial attack vectors | Authentication exposure and password recovery observed (11 December 2026) | NetNTLMv2 recovery verified by screenshot (1/1); causal link to poisoning and successful account access not established. See [assessment journal](docs/03-assessment-journal.md). |
 | Post-compromise enumeration | To verify | Document commands, authorised scope and results |
 | Post-compromise attacks | To verify | Record only exercises personally reproduced |
 | Detection, hardening and mitigation | Planned | Map each verified finding to appropriate controls |
@@ -80,3 +80,5 @@ VMnet8 NAT is identified; all four baseline snapshots (Kali, HYDRA-DC, THEPUNISH
 ## Current assessment milestone — 11 December 2026
 
 Name-resolution security and SMB authentication exposure observations are recorded in the [assessment journal](docs/03-assessment-journal.md). Recommended controls are documented in the [mitigation mapping](docs/05-mitigation-mapping.md). Raw authentication material and environment identifiers are withheld. The user confirms authorised testing in a VMware training environment isolated from the live university network. Isolation and permission are user-reported; publication permission has not been independently verified.
+
+The 11 December password-strength assessment subsequently demonstrated recovery of one captured lab authentication response. Successful login or privilege escalation has not been established.
