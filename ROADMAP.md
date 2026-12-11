@@ -9,7 +9,7 @@
 | Name-resolution and authentication exposure | Observed |
 | Offline password assessment | Verified recovery |
 | Authenticated shell access (PsExec) | Reference documented; personal verification pending |
-| IPv6 / DNS takeover | Pending |
+| IPv6 DNS takeover and LDAP enumeration | Reference documented; personal verification pending |
 | Post-compromise enumeration | Pending |
 | Kerberoasting | Setup documented |
 | Pass attacks and credential security | Pending |

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence standards](README.md)
 
-40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Eight additional assessment screenshots are provided unchanged, alongside seven separately identified shell-access reference screenshots.
+40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Eight additional assessment screenshots are provided unchanged, alongside 19 separately identified reference screenshots covering shell access and IPv6/LDAP enumeration.
 
 ## Infrastructure and initial checks
 
@@ -99,5 +99,26 @@ Extracted from pages 8–10 of the supplied lab manual. These are reference scre
 | [Screenshot 53](shell-access_53-target-configuration.png) | Workstation and domain configuration |
 | [Screenshot 54](shell-access_54-authentication-configuration.png) | Authentication and listener configuration |
 | [Screenshot 55](shell-access_55-meterpreter-session.png) | Meterpreter session and directory listing |
+
+## IPv6 DNS takeover and LDAP enumeration — lab manual reference
+
+Extracted from pages 8–13 of the supplied lab manual.
+
+[View the illustrated reference assessment](../docs/03-assessment-journal.md#04--ipv6-dns-takeover-and-ldap-enumeration).
+
+| Screenshot | Observation |
+| --- | --- |
+| [Screenshot 56](ipv6_56-route-verification.png) | Lab network route |
+| [Screenshot 57](ipv6_57-relay-listener.png) | NTLMRelayX initialisation |
+| [Screenshot 58](ipv6_58-mitm6-initialisation.png) | MITM6 initialisation |
+| [Screenshot 59](ipv6_59-workstation-restart.jpeg) | Windows workstation restart |
+| [Screenshot 60](ipv6_60-ipv6-dns-activity.png) | IPv6 and DNS response activity |
+| [Screenshot 61](ipv6_61-ldaps-authentication.png) | Successful relayed LDAPS authentication |
+| [Screenshot 62](ipv6_62-directory-reports.png) | Generated directory reports |
+| [Screenshot 63](ipv6_63-domain-computers.png) | Domain computer inventory |
+| [Screenshot 64](ipv6_64-computers-by-os.png) | Computers grouped by operating system |
+| [Screenshot 65](ipv6_65-domain-groups.png) | Domain groups |
+| [Screenshot 66](ipv6_66-domain-users.png) | Domain users and account descriptions |
+| [Screenshot 67](ipv6_67-users-by-group.png) | Users grouped by membership |
 
 [Original inline gallery](https://github.com/ObitoX86/PEH-active-directory-lab/blob/974e2dcc3a4b9991b9322e898be95df1494ec62e/evidence/INDEX.md)

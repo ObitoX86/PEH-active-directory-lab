@@ -23,6 +23,7 @@ A practical cybersecurity portfolio project exploring Windows Active Directory c
 | Offline password assessment | One lab password recovered | Verified |
 | Authenticated shell access (PsExec) | Meterpreter session shown in supplied lab manual | Reference documented; personal verification pending |
 | Kerberoasting | Intentional service-account weakness documented | Setup only |
+| IPv6 DNS takeover and LDAP enumeration | Reference shows successful LDAPS authentication and directory reports | Reference documented; personal verification pending |
 | Post-compromise enumeration and attacks | Not yet verified | Planned |
 
 [Assessment write-ups](docs/03-assessment-journal.md) · [Mitigations](docs/05-mitigation-mapping.md) · [Roadmap](ROADMAP.md)
@@ -42,7 +43,7 @@ The diagram represents the original infrastructure lab. Later assessment observa
 
 ## Evidence
 
-[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots, eight original assessment screenshots and seven shell-access reference screenshots.
+[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots, eight original assessment screenshots and 19 lab-manual reference screenshots.
 
 ![Domain controller verification](evidence/2026-11-20_03-hydra-dc-ad-identity.png)
 
