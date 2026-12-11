@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence standards](README.md)
 
-40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Eight additional assessment screenshots are provided unchanged.
+40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Eight additional assessment screenshots are provided unchanged, alongside seven separately identified shell-access reference screenshots.
 
 ## Infrastructure and initial checks
 
@@ -85,5 +85,19 @@
 | [Screenshot 46](2026-12-11_46-hash-file.webp) | Captured authentication record saved to file |
 | [Screenshot 47](2026-12-11_47-hashcat-assessment.webp) | Hashcat password-strength assessment |
 | [Screenshot 48](2026-12-11_48-hashcat-recovery-result.webp) | Successful offline password recovery |
+
+## Authenticated shell access — lab manual reference
+
+Extracted from pages 8–10 of the supplied lab manual. These are reference screenshots, not independently verified personal results.
+
+| Screenshot | Observation |
+| --- | --- |
+| [Screenshot 49](shell-access_49-metasploit-startup.png) | Metasploit startup |
+| [Screenshot 50](shell-access_50-psexec-search.png) | Module search |
+| [Screenshot 51](shell-access_51-psexec-module.png) | PsExec module selection |
+| [Screenshot 52](shell-access_52-meterpreter-payload.png) | Meterpreter payload selection |
+| [Screenshot 53](shell-access_53-target-configuration.png) | Workstation and domain configuration |
+| [Screenshot 54](shell-access_54-authentication-configuration.png) | Authentication and listener configuration |
+| [Screenshot 55](shell-access_55-meterpreter-session.png) | Meterpreter session and directory listing |
 
 [Original inline gallery](https://github.com/ObitoX86/PEH-active-directory-lab/blob/974e2dcc3a4b9991b9322e898be95df1494ec62e/evidence/INDEX.md)

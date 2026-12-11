@@ -8,7 +8,7 @@
 | Network isolation and connectivity | Baseline documented |
 | Name-resolution and authentication exposure | Observed |
 | Offline password assessment | Verified recovery |
-| SMB relay / shell access | Pending |
+| Authenticated shell access (PsExec) | Reference documented; personal verification pending |
 | IPv6 / DNS takeover | Pending |
 | Post-compromise enumeration | Pending |
 | Kerberoasting | Setup documented |

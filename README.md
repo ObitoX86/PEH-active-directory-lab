@@ -21,7 +21,7 @@ A practical cybersecurity portfolio project exploring Windows Active Directory c
 | --- | --- | --- |
 | Name-resolution poisoning | Poisoned responses and SMB authentication exposure observed; causal link unconfirmed | Observed |
 | Offline password assessment | One lab password recovered | Verified |
-| SMB relay / shell access | No successful access recorded | Pending |
+| Authenticated shell access (PsExec) | Meterpreter session shown in supplied lab manual | Reference documented; personal verification pending |
 | Kerberoasting | Intentional service-account weakness documented | Setup only |
 | Post-compromise enumeration and attacks | Not yet verified | Planned |
 
@@ -42,7 +42,7 @@ The diagram represents the original infrastructure lab. Later assessment observa
 
 ## Evidence
 
-[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots and eight original assessment screenshots.
+[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots, eight original assessment screenshots and seven shell-access reference screenshots.
 
 ![Domain controller verification](evidence/2026-11-20_03-hydra-dc-ad-identity.png)
 

@@ -6,4 +6,4 @@ The baseline collection contains 40 screenshots covering infrastructure, Active 
 
 Use descriptive filenames and retain only meaningful evidence in write-ups. Preserve supplied screenshots and technical outcomes accurately; apply redaction only when requested.
 
-Eight original assessment screenshots are indexed alongside the baseline collection. The [security assessment](../docs/03-assessment-journal.md) explains the results and limitations. The lab authentication captures are intentionally visible. The offline recovery evidence is also included.
+Eight original assessment screenshots are indexed alongside the baseline collection. The [security assessment](../docs/03-assessment-journal.md) explains the results and limitations. The lab authentication captures are intentionally visible. The offline recovery evidence is also included. Seven additional screenshots extracted unchanged from the supplied shell-access lab manual are indexed separately as reference evidence.
