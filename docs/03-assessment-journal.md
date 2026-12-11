@@ -16,11 +16,11 @@
 
 ### Screenshot evidence
 
-![Responder authentication exposure — sensitive fields redacted](../evidence/2026-12-11_45-responder-authentication-exposure.png)
+![Responder authentication exposure](../evidence/2026-12-11_45-responder-authentication-exposure.webp)
 
-![Windows authentication prompt — access denied](../evidence/2026-12-11_44-windows-access-denied.png)
+![Windows authentication prompt — access denied](../evidence/2026-12-11_44-windows-access-denied.webp)
 
-[Responder initialisation](../evidence/2026-12-11_41-responder-initialisation.png) · [Kali interfaces](../evidence/2026-12-11_42-kali-interface-configuration.png) · [Windows network path](../evidence/2026-12-11_43-windows-network-path.png)
+[Responder initialisation](../evidence/2026-12-11_41-responder-initialisation.webp) · [Kali interfaces](../evidence/2026-12-11_42-kali-interface-configuration.webp) · [Windows network path](../evidence/2026-12-11_43-windows-network-path.webp)
 
 ## 02 — Offline password-strength assessment
 
@@ -40,7 +40,7 @@ Pending verified results.
 
 ## Evidence and scope
 
-Five redacted screenshots support the name-resolution and authentication exposure observations. Raw challenge-response values and recovered passwords are not published. The offline recovery screenshot has not been published. The user confirmed authorisation and isolation for the assessment environment; these were not independently verified. The interface screenshot shows two active network adapters, so it does not itself establish containment. These observations are not attributed to the original infrastructure hosts without matching evidence.
+Five original screenshots support the name-resolution and authentication exposure observations. The lab challenge-response values are visible as supplied. The offline recovery screenshot has not been published. The user confirmed authorisation and isolation for the assessment environment; these were not independently verified. The interface screenshot shows two active network adapters, so it does not itself establish containment. These observations are not attributed to the original infrastructure hosts without matching evidence.
 
 Mitigations are recommendations, not verified remediations.
 

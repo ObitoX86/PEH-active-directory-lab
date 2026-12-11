@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Evidence standards](README.md)
 
-40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Five additional assessment screenshots are provided with sensitive fields redacted. The offline recovery screenshot is not published.
+40 baseline screenshots recorded on 20 November 2026. Select an image to view the original evidence. Five additional assessment screenshots are provided unchanged. The offline recovery screenshot is not published.
 
 ## Infrastructure and initial checks
 
@@ -68,10 +68,10 @@
 
 | Screenshot | Observation |
 | --- | --- |
-| [Screenshot 41](2026-12-11_41-responder-initialisation.png) | Responder initialisation |
-| [Screenshot 42](2026-12-11_42-kali-interface-configuration.png) | Kali interface configuration |
-| [Screenshot 43](2026-12-11_43-windows-network-path.png) | Windows network path |
-| [Screenshot 44](2026-12-11_44-windows-access-denied.png) | Windows credentials prompt and access denied |
-| [Screenshot 45](2026-12-11_45-responder-authentication-exposure.png) | Poisoned responses and redacted NetNTLMv2 records |
+| [Screenshot 41](2026-12-11_41-responder-initialisation.webp) | Responder initialisation |
+| [Screenshot 42](2026-12-11_42-kali-interface-configuration.webp) | Kali interface configuration |
+| [Screenshot 43](2026-12-11_43-windows-network-path.webp) | Windows network path |
+| [Screenshot 44](2026-12-11_44-windows-access-denied.webp) | Windows credentials prompt and access denied |
+| [Screenshot 45](2026-12-11_45-responder-authentication-exposure.webp) | Poisoned responses and NetNTLMv2 records |
 
 [Original inline gallery](https://github.com/ObitoX86/PEH-active-directory-lab/blob/974e2dcc3a4b9991b9322e898be95df1494ec62e/evidence/INDEX.md)

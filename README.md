@@ -42,12 +42,12 @@ The diagram represents the original infrastructure lab. Later assessment observa
 
 ## Evidence
 
-[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots and five redacted assessment screenshots.
+[Browse the screenshot index](evidence/INDEX.md) for 40 baseline screenshots and five original assessment screenshots.
 
 ![Domain controller verification](evidence/2026-11-20_03-hydra-dc-ad-identity.png)
 
 ## Scope
 
-Testing is limited to authorised virtual training environments. Raw authentication material is excluded. Mitigation recommendations are not presented as tested controls.
+Testing is limited to authorised virtual training environments. The assessment evidence includes intentionally published lab authentication captures. Mitigation recommendations are not presented as tested controls.
 
 **Project status:** In progress.
