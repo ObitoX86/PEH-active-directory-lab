@@ -2,7 +2,7 @@
 
 ## Objective
 
-Practise Windows Active Directory configuration, security assessment and mitigation in a controlled virtual environment as part of TCM Security's PEH course, and document evidence for a professional portfolio.
+The objective is to practice Windows Active Directory configuration, security assessment and mitigation in a controlled virtual environment as part of TCM Security's PEH course, and to document evidence for a professional portfolio.
 
 ## Confirmed context
 
