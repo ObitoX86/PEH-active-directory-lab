@@ -1272,6 +1272,20 @@ RTNETLINK answers: Network is unreachable
 
 ---
 
+## 2026-12-11 — Name-resolution security and NTLMv2 authentication exposure
+
+**Objective:** Assess the security implications of legacy name-resolution protocols and Windows authentication.
+
+**Observed evidence:** Screenshots supplied on 11 December show Responder initialisation, reported LLMNR, mDNS and NBT-NS poisoned responses, a Windows network credentials prompt with access denied, and multiple SMB NTLMv2 challenge-response records.
+
+**Interpretation:** Authentication material exposure was observed. A direct IP-based UNC connection was also shown; this does not independently establish that name-resolution poisoning caused the captured authentication attempts. Password recovery, successful access, account compromise and relay were not demonstrated.
+
+**Defensive controls (recommended, not yet tested):** Disable unnecessary LLMNR and NBT-NS, restrict NTLM where feasible, enforce SMB signing to reduce relay risk, and monitor anomalous name-resolution responses.
+
+**Evidence handling:** Original screenshots are withheld from public publication because they contain authentication material and environment identifiers. This observation is not attributed to the previously inventoried machines. Scope and evidence-publication permissions have not been independently verified.
+
+---
+
 ## New entry template
 
 **Date:** YYYY-MM-DD  
