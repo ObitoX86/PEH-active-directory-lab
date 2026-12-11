@@ -1298,6 +1298,12 @@ RTNETLINK answers: Network is unreachable
 
 ---
 
+## 2026-12-11 — Mitigation strategy (course reference)
+
+Documented Windows policy settings for disabling LLMNR and NetBIOS over TCP/IP, plus compensating controls (NAC and strong passwords). See [mitigation configuration](05-mitigation-mapping.md#llmnrnbt-ns-mitigation-configuration-course-reference-2026-12-11). No mitigation deployment or effectiveness testing is evidenced.
+
+---
+
 ## New entry template
 
 **Date:** YYYY-MM-DD  
