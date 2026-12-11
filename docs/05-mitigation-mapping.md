@@ -5,6 +5,7 @@ These are **study topics from the PEH course** with evidence status distinguishe
 | PEH topic | Lab verification | Defence / detection research needed |
 | --- | --- | --- |
 | LLMNR/NBT-NS poisoning | Poisoned responses and SMB NTLMv2 exposure observed (2026-12-11); causal link not independently established | Disable unnecessary LLMNR/NBT-NS; restrict NTLM; enforce SMB signing to reduce relay risk; monitor anomalous responses. Controls not yet tested. |
+| Offline password-strength assessment | NetNTLMv2 password recovery observed (1/1, 2026-12-11); successful login not verified | Strong unique passwords; screen common and compromised passwords; restrict legacy authentication. Controls not yet tested. |
 | SMB relay | Not yet recorded | SMB signing and authentication configuration |
 | IPv6 / DNS takeover | Not yet recorded | IPv6 policy, DHCPv6/DNS monitoring |
 | Kerberoasting | **Prerequisite identified; no attack yet.** `SQLService` is a direct `Domain Admins` member with registered SPN `HYDRA-DC/SQLService.MARVEL.local:60111` (deliberate PEH lab setup) | Limit service-account privileges; prefer gMSAs where applicable; review SPN ownership, service-account password strength and Kerberos authentication monitoring |
