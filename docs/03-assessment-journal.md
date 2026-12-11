@@ -1282,7 +1282,7 @@ RTNETLINK answers: Network is unreachable
 
 **Defensive controls (recommended, not yet tested):** Disable unnecessary LLMNR and NBT-NS, restrict NTLM where feasible, enforce SMB signing to reduce relay risk, and monitor anomalous name-resolution responses.
 
-**Evidence handling:** Original screenshots are withheld from public publication because they contain authentication material and environment identifiers. This observation is not attributed to the previously inventoried machines. Scope and evidence-publication permissions have not been independently verified.
+**Evidence handling:** Original screenshots are withheld from public publication because they contain authentication material and environment identifiers. This observation is not attributed to the previously inventoried machines. The user confirms the exercise was authorised and the VMware training environment is completely isolated from the university's live network. This is user-confirmed, not independently verified. Public evidence should exclude raw authentication material.
 
 ---
 
