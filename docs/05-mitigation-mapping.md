@@ -14,3 +14,12 @@ These are **study topics from the PEH course** with evidence status distinguishe
 | Golden ticket concepts | Not yet recorded | Domain controller / KRBTGT security and recovery planning |
 
 Add actual detection and mitigation evidence only after verifying the exercise and researching appropriate controls.
+
+## LLMNR/NBT-NS mitigation configuration (course reference, 2026-12-11)
+
+- **LLMNR:** In Group Policy Editor, navigate to Computer Configuration > Administrative Templates > Network > DNS Client > Turn off multicast name resolution; set to Enabled. In a managed domain, apply through an appropriate computer GPO.
+- **NBT-NS:** In the network adapter's IPv4 properties, select Advanced > WINS > Disable NetBIOS over TCP/IP. Check compatibility with legacy services before deployment.
+- **Where legacy protocols remain necessary:** Require Network Access Control (NAC) and strong, unique passwords (at least 15 characters in the course recommendation); restrict commonly used passwords.
+- **Additional control:** Restrict NTLM where compatible. Disabling these fallback protocols does not itself prevent direct IP-based SMB authentication exposure.
+
+**Verification status:** Recommended configuration only; changes and effectiveness have not been demonstrated. Validate policy application and normal service functionality, and monitor for residual legacy name-resolution traffic.
