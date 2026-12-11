@@ -2,25 +2,47 @@
 
 [Home](../README.md) · [Mitigations](05-mitigation-mapping.md) · [Evidence](../evidence/INDEX.md)
 
-## 01 — Name-resolution poisoning and authentication exposure
+## 01 — LLMNR poisoning and NTLMv2 capture
 
-**Objective:** Evaluate legacy name-resolution and Windows authentication weaknesses.
+**Objective:** Demonstrate the exposure of Windows authentication material in an authorised lab.
 
-**Tool:** Responder.
+**Tool:** Responder
 
-**Result:** Screenshots supplied on 11 December 2026 showed reported LLMNR, NBT-NS and mDNS poisoned responses, SMB NetNTLMv2 challenge-response records and a Windows credentials prompt with access denied.
+### 1. Lab network configuration
 
-**Impact:** Exposed authentication material may be susceptible to offline password recovery. The direct IP-based UNC connection shown does not establish that poisoning caused the capture. No relay or successful login was verified.
+The Kali interface configuration identifies the network used for the demonstration.
 
-**Mitigation:** Disable unnecessary fallback name-resolution protocols, restrict legacy authentication and enforce SMB signing to reduce relay risk.
+![Kali network interfaces](../evidence/2026-12-11_42-kali-interface-configuration.webp)
 
-### Screenshot evidence
+### 2. Responder initialisation
 
-![Responder authentication exposure](../evidence/2026-12-11_45-responder-authentication-exposure.webp)
+Responder is running with legacy name-resolution listeners enabled.
 
-![Windows authentication prompt — access denied](../evidence/2026-12-11_44-windows-access-denied.webp)
+![Responder initialisation](../evidence/2026-12-11_41-responder-initialisation.webp)
 
-[Responder initialisation](../evidence/2026-12-11_41-responder-initialisation.webp) · [Kali interfaces](../evidence/2026-12-11_42-kali-interface-configuration.webp) · [Windows network path](../evidence/2026-12-11_43-windows-network-path.webp)
+### 3. Windows authentication attempt
+
+Windows File Explorer shows a direct network path to the testing machine.
+
+![Windows network path](../evidence/2026-12-11_43-windows-network-path.webp)
+
+Windows displays a network credentials prompt and reports access denied.
+
+![Windows credentials prompt](../evidence/2026-12-11_44-windows-access-denied.webp)
+
+### 4. Captured authentication material
+
+Responder reports poisoned LLMNR, mDNS and NBT-NS responses alongside SMB NetNTLMv2 challenge-response records.
+
+![Poisoning and NTLMv2 capture results](../evidence/2026-12-11_45-responder-authentication-exposure.webp)
+
+### Result and mitigation
+
+**Impact:** Authentication material was exposed, creating a risk of offline password recovery. The direct network path does not establish that poisoning caused the capture. Successful login and relay were not demonstrated.
+
+**Mitigation:** Disable unnecessary LLMNR and NBT-NS, restrict NTLM where feasible, enforce SMB signing to reduce relay risk and use strong, unique passwords.
+
+[Defensive controls](05-mitigation-mapping.md)
 
 ## 02 — Offline password-strength assessment
 
